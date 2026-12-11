@@ -1,0 +1,105 @@
+{
+  "clean_summary": {
+    "retired_references": 0,
+    "surfaces": {
+      "config": "READY",
+      "eval_suite": "READY",
+      "prompt": "READY",
+      "routing": "READY"
+    },
+    "total_references": 23
+  },
+  "passed": 13,
+  "scenarios": [
+    {
+      "detail": "total=23",
+      "name": "seeded_total_references",
+      "passed": true
+    },
+    {
+      "detail": "by_format={'env': 3, 'json': 13, 'toml': 3, 'txt': 4}",
+      "name": "seeded_by_format",
+      "passed": true
+    },
+    {
+      "detail": "retired=11",
+      "name": "seeded_retired_references",
+      "passed": true
+    },
+    {
+      "detail": "hard={'env_indirection_retired': 1, 'env_indirection_total': 2, 'fallback_retired': 2, 'floating_alias_retired': 1, 'dated_snapshot_retired': 10, 'eval_baseline_invalidated': 1}",
+      "name": "env_indirection_found",
+      "passed": true
+    },
+    {
+      "detail": "fallback_retired=2",
+      "name": "fallback_retired_found",
+      "passed": true
+    },
+    {
+      "detail": "floating=1",
+      "name": "floating_alias_retired_found",
+      "passed": true
+    },
+    {
+      "detail": "dated=10",
+      "name": "dated_snapshot_retired_found",
+      "passed": true
+    },
+    {
+      "detail": "baseline=1",
+      "name": "eval_baseline_invalidated",
+      "passed": true
+    },
+    {
+      "detail": "verdicts={'config': 'BLOCKED', 'prompt': 'BLOCKED', 'eval_suite': 'BLOCKED', 'routing': 'BLOCKED'}",
+      "name": "seeded_all_surfaces_blocked",
+      "passed": true
+    },
+    {
+      "detail": "clean_retired=0",
+      "name": "clean_surfaces_unflagged",
+      "passed": true
+    },
+    {
+      "detail": "clean_total=23",
+      "name": "clean_total_references",
+      "passed": true
+    },
+    {
+      "detail": "first={'model': 'lumen-mini-2024-09-01', 'retire_on': '2026-01-15', 'replacement': 'lumen-mini-2-2026-01-10', 'file': 'config/app.env'}",
+      "name": "deadline_ordering",
+      "passed": true
+    },
+    {
+      "detail": "every retired reference carries a replacement",
+      "name": "replacements_mapped",
+      "passed": true
+    }
+  ],
+  "seeded_summary": {
+    "hard_cases": {
+      "dated_snapshot_retired": 10,
+      "env_indirection_retired": 1,
+      "env_indirection_total": 2,
+      "eval_baseline_invalidated": 1,
+      "fallback_retired": 2,
+      "floating_alias_retired": 1
+    },
+    "references_by_format": {
+      "env": 3,
+      "json": 13,
+      "toml": 3,
+      "txt": 4
+    },
+    "retired_references": 11,
+    "surfaces": {
+      "config": "BLOCKED",
+      "eval_suite": "BLOCKED",
+      "prompt": "BLOCKED",
+      "routing": "BLOCKED"
+    },
+    "total_references": 23
+  },
+  "total": 13
+}
