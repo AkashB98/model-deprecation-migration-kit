@@ -1,0 +1,7 @@
+{
+  "service": "support-copilot",
+  "model": "nova-1-2024-06-01",
+  "fallback_model": "nova-2-2026-01-15",
+  "summarizer_model": "${PRIMARY_MODEL}",
+  "embedding_model": "nova-2-latest"
+}
