@@ -1,0 +1,7 @@
+{
+  "suite_name": "support-golden",
+  "model": "nova-1-2024-06-01",
+  "pinned_baseline_model": "nova-1-2024-06-01",
+  "golden_file": "goldens/support.json",
+  "judge_model": "nova-2-2026-01-15"
+}
