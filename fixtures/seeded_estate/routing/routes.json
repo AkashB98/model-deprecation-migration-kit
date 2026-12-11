@@ -1,0 +1,7 @@
+{
+  "routes": [
+    {"name": "chat", "primary_model": "nova-2-2026-01-15", "fallback_model": "nova-1-2024-06-01"},
+    {"name": "reason", "primary_model": "atlas-reason-2-2026-03-01", "fallback_model": "lumen-pro-2025-02-14"},
+    {"name": "mini", "primary_model": "lumen-mini-2-2026-01-10", "fallback_model": "lumen-mini-2-2026-01-10"}
+  ]
+}
