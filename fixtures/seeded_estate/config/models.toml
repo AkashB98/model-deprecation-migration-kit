@@ -1,0 +1,8 @@
+[chat]
+model = "lumen-pro-2025-02-14"
+
+[chat.fallback]
+model = "lumen-pro-2-2026-02-01"
+
+[reasoning]
+model = "atlas-reason-2-2026-03-01"
