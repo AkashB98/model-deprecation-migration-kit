@@ -1,0 +1,5 @@
+You are a support copilot. Be concise and cite the order id.
+# model: nova-1-latest
+summarizer: ${SUMMARIZER_MODEL}
+backup_model: atlas-reason-2025-04-01
+Answer in the customer tone.
