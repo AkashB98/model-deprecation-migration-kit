@@ -1,0 +1,11 @@
+{
+  "note": "SYNTHETIC deprecation table for demonstration only. Model names and dates are fictional-but-plausible fixtures, not vendor announcements.",
+  "deprecations": [
+    {"model_id": "lumen-mini-2024-09-01", "deprecated_on": "2025-06-01", "retire_on": "2026-01-15", "replacement": "lumen-mini-2-2026-01-10"},
+    {"model_id": "nova-1-2024-06-01", "deprecated_on": "2025-09-01", "retire_on": "2026-03-01", "replacement": "nova-2-2026-01-15"},
+    {"model_id": "nova-1-latest", "deprecated_on": "2025-09-01", "retire_on": "2026-03-01", "replacement": "nova-2-latest", "alias_of": "nova-1"},
+    {"model_id": "lumen-pro-2025-02-14", "deprecated_on": "2025-11-01", "retire_on": "2026-06-30", "replacement": "lumen-pro-2-2026-02-01"},
+    {"model_id": "atlas-reason-2025-04-01", "deprecated_on": "2026-01-10", "retire_on": "2026-09-01", "replacement": "atlas-reason-2-2026-03-01"}
+  ],
+  "current_models": ["nova-2-2026-01-15", "nova-2-latest", "lumen-pro-2-2026-02-01", "lumen-mini-2-2026-01-10", "atlas-reason-2-2026-03-01"]
+}
